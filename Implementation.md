@@ -1,3 +1,5 @@
 If you have done all the steps mentioned in "Project Setup", your algorithm java class file (here we use MyAlgorithm.java) should look like this:
 
-`int a = 5;`
+`public class MyAlgorithm {
+
+}`
